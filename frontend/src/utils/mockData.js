@@ -126,8 +126,8 @@ export const mockEquityData = [
   { time: '2024-01-10', equity: 10720 },
   { time: '2024-01-11', equity: 10890 },
   { time: '2024-01-12', equity: 11050 },
-  { time: '2024-01-15', equity: 14567.89
-};
+  { time: '2024-01-15', equity: 14567.89 }
+];
 
 export const mockOhlcData = [
   { time: '2024-01-15T08:00:00Z', open: 1.0820, high: 1.0845, low: 1.0815, close: 1.0840, volume: 1250 },
